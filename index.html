@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olivia en la luna</title>
+<meta name="description" content="Olivia en la luna: vídeos animados y la aplicación olivia-estudio.">
+<style>
+:root{--bg:#f6f4ef;--card:#fffdf9;--ink:#1f2333;--soft:#5b6075;--line:#e3dfd5;--acc:#3d4a8f;--moon:#e9c46a}
+@media (prefers-color-scheme:dark){:root{--bg:#12141f;--card:#1a1d2b;--ink:#eceaf2;--soft:#a4a8bd;--line:#2b2f43;--acc:#aab6ff;--moon:#f0d58a}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Georgia,"Iowan Old Style","Times New Roman",serif}
+.wrap{max-width:720px;margin:0 auto;padding:40px 22px 56px}
+header{display:flex;align-items:center;gap:14px;margin-bottom:34px}
+.moon{width:38px;height:38px;border-radius:50%;background:var(--moon);box-shadow:inset -9px -5px 0 rgba(0,0,0,.13);flex:none}
+.brand{font:600 15px/1.2 system-ui,-apple-system,"Segoe UI",sans-serif;letter-spacing:.08em;text-transform:uppercase;color:var(--soft)}
+.brand a{color:inherit;text-decoration:none}
+h1{font-size:2.1rem;line-height:1.2;margin:0 0 .5em;text-wrap:balance}
+h2{font:600 1.05rem/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;margin:2.2em 0 .5em;letter-spacing:.01em}
+p,li{color:var(--ink)}p{margin:.7em 0}ul{padding-left:1.2em;margin:.6em 0}li{margin:.35em 0}
+.lead{font-size:1.15rem;color:var(--soft)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;margin:26px 0}
+.card h2{margin-top:0}
+.meta{font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--soft)}
+a{color:var(--acc);text-underline-offset:3px;overflow-wrap:anywhere}
+a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:3px}
+nav.links{display:flex;flex-wrap:wrap;gap:10px 22px;font:15px/1.4 system-ui,-apple-system,"Segoe UI",sans-serif;margin-top:8px}
+footer{margin-top:44px;padding-top:18px;border-top:1px solid var(--line)}
+[lang=en]{font-style:italic}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><div class="moon" aria-hidden="true"></div><div class="brand"><a href="index.html">Olivia en la luna</a></div></header>
+<main>
+<h1>Olivia en la luna</h1>
+<p class="lead">Olivia es un personaje animado que cuenta historias cortas: reels y vídeos de animación sobre el día a día, vistos con calma y con un poco de humor.</p>
+<p>La encuentras como <strong>@olivia.enlaluna</strong> en redes sociales y en su canal de YouTube.</p>
+
+<h2>La aplicación «olivia-estudio»</h2>
+<p>«olivia-estudio» es la herramienta interna con la que Olivia publica sus propios vídeos. Hace una sola cosa: <strong>subir los vídeos de Olivia al canal de YouTube de Olivia</strong>.</p>
+<ul>
+<li>Usa YouTube API Services con un único permiso de Google: subir vídeos (<code>youtube.upload</code>).</li>
+<li>Solo se conecta a la cuenta de la propia Olivia. No es un servicio abierto al público ni pide acceso a cuentas de otras personas.</li>
+<li>No lee, modifica ni borra otros datos de la cuenta, y no recoge datos de quienes ven los vídeos.</li>
+</ul>
+<p>Los detalles están en la <a href="privacidad.html">política de privacidad</a> y en las <a href="condiciones.html">condiciones de uso</a>.</p>
+
+<div class="card">
+<h2>Contacto</h2>
+<p>Para cualquier duda sobre Olivia, sus vídeos o esta aplicación: <a href="mailto:olivia.en.la.luna@gmail.com">olivia.en.la.luna@gmail.com</a></p>
+</div>
+
+<div class="card" lang="en">
+<h2>In English</h2>
+<p>Olivia en la luna (“Olivia on the moon”) is an animated character who publishes short animated videos. “olivia-estudio” is her internal publishing tool: it uses YouTube API Services with a single Google permission (<code>youtube.upload</code>) to upload Olivia’s own videos to Olivia’s own YouTube channel. It does not access anyone else’s account or collect viewer data. See the <a href="privacidad.html">privacy policy</a> and <a href="condiciones.html">terms of use</a>. Contact: <a href="mailto:olivia.en.la.luna@gmail.com">olivia.en.la.luna@gmail.com</a></p>
+</div>
+</main>
+<footer>
+<nav class="links" aria-label="Enlaces"><a href="index.html">Inicio</a><a href="privacidad.html">Política de privacidad</a><a href="condiciones.html">Condiciones de uso</a></nav>
+<p class="meta">© 2026 Olivia en la luna · Contacto: <a href="mailto:olivia.en.la.luna@gmail.com">olivia.en.la.luna@gmail.com</a></p>
+</footer>
+</div>
+</body>
+</html>
